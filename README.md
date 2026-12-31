@@ -9,3 +9,12 @@ The main objective is to analyze individual player
 statistics, identify performance trends and investigate
 the relationship between draft status and player
 performance.
+
+## Tools and Technologies
+
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+- Git and GitHub
