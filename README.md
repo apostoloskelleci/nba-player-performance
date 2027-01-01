@@ -18,3 +18,5 @@ performance.
 - Seaborn
 - Jupyter Notebook
 - Git and GitHub
+
+Status: in Bearbeitung
