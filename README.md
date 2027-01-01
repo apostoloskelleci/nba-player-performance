@@ -19,4 +19,4 @@ performance.
 - Jupyter Notebook
 - Git and GitHub
 
-Status: in Bearbeitung
+Status: in Bearbeitung, erste Visualisierungen entstehen
